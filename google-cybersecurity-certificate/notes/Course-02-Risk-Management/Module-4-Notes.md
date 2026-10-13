@@ -1,27 +1,34 @@
 # Course 2 - Module 4: Incident Response & Incident Response Playbooks
 
-## 📌 Module Overview
-Module 4 explores the incident response lifecycle, threat containment tactics, incident documentation, and the creation/execution of incident playbooks.
+**Course**: Course 2: Play It Safe: Manage Security Risks
+**Module**: Module 4 — Incident Response Playbooks and Execution
+**Status**: ✅ Completed
 
 ---
 
-## 🔑 Key Topics & Notes
+## 📘 Course Overview
+Module 4 covers the Incident Response (IR) lifecycle, threat containment strategies, post-incident analysis, and constructing step-by-step incident response playbooks.
 
-### 1. NIST Incident Response Lifecycle
-1. **Preparation**: Developing playbooks, training responders, establishing tools, and hardening systems.
-2. **Detection & Analysis**: Identifying potential security incidents via SIEM alerts, sensor data, or user reports; analyzing impact and severity.
+---
+
+## 🔑 Key Concepts & Deep-Dive Notes
+
+### 1. NIST Incident Response Lifecycle (SP 800-61)
+1. **Preparation**: Creating playbooks, assembling IR team (CSIRT), setting up logging and tools, hardening endpoints.
+2. **Detection & Analysis**: Monitoring SIEM alerts, determining incident scope, analyzing attack indicators (IoCs).
 3. **Containment, Eradication, & Recovery**:
-   - *Short-term Containment*: Isolating affected host from network.
-   - *Long-term Containment*: Applying temporary patches or access restrictions.
-   - *Eradication*: Removing malware, unauthorized accounts, or compromised components.
-   - *Recovery*: Restoring systems from clean backups and validating normal operation.
-4. **Post-Incident Activity**: Conducting Lessons Learned reviews, updating playbooks, and improving controls.
+   - *Containment*: Stopping the attack from spreading (e.g., isolating host, disabling compromised accounts).
+   - *Eradication*: Removing malware payloads, backdoors, and threat actor artifacts.
+   - *Recovery*: Restoring systems from trusted backups and validating normal operational state.
+4. **Post-Incident Activity**: Conducting "Lessons Learned" meetings, updating documentation, refining playbooks.
+
+---
 
 ### 2. Incident Response Playbooks
-- **Purpose**: Pre-defined step-by-step procedural guides for responding to specific incident categories (e.g., Ransomware, Phishing, Unauthorized Access, Data Exfiltration).
-- **Benefits**: Ensures consistency, reduces response times (MTTR - Mean Time to Respond), and reduces human error during high-stress incidents.
+- **Definition**: A documented, step-by-step checklist or procedure designed for responding to specific cyber incident scenarios (e.g., Malware, Phishing, Ransomware, Unauthorized Access).
+- **Benefits**: Ensures quick, structured response times, minimizes human error under pressure, and standardizes SOC operations.
 
 ---
 
-## 💡 Key Takeaways
-- Quick containment prevents minor security breaches from becoming catastrophic data losses.
+## 📝 Key Takeaways
+- Pre-planned playbooks significantly reduce Mean Time to Respond (MTTR) during active cyber attacks.

@@ -1,28 +1,34 @@
 # Course 2 - Module 3: Security Audits & SIEM Tools
 
-## 📌 Module Overview
-Module 3 covers security audits, compliance evaluations, log management, and Security Information and Event Management (SIEM) tools.
+**Course**: Course 2: Play It Safe: Manage Security Risks
+**Module**: Module 3 — Security Audits and SIEM Operations
+**Status**: ✅ Completed
 
 ---
 
-## 🔑 Key Topics & Notes
+## 📘 Course Overview
+Module 3 explores how organizations assess compliance and control effectiveness through security audits, alongside centralized event monitoring using Security Information and Event Management (SIEM) tools.
+
+---
+
+## 🔑 Key Concepts & Deep-Dive Notes
 
 ### 1. Security Audits
-- **Definition**: A systematic, measurable technical assessment of a system's adherence to organizational security policies and compliance standards.
-- **Audit Process**:
-  1. Determine scope and objectives.
-  2. Gather evidence (logs, configuration files, interview responses).
-  3. Evaluate controls against security benchmarks (e.g., CIS Benchmarks).
-  4. Document gaps, vulnerabilities, and compliance failures.
-  5. Provide prioritized remediation recommendations.
-
-### 2. SIEM Tools & Centralized Logging
-- **SIEM Functions**: Centralized log aggregation, real-time event correlation, threat detection alerting, compliance reporting, and incident investigation.
-- **Popular SIEM Platforms**:
-  - **Google Chronicle**: Cloud-native platform capable of searching massive telemetry datasets in seconds.
-  - **Splunk Enterprise Security**: widely used SIEM platform offering customizable dashboards, SPL queries, and automated workflows.
+- **Definition**: An official, systematic evaluation of an organization's security controls, compliance posture, and adherence to policies.
+- **Internal vs. External Audits**:
+  - *Internal Audits*: Conducted by internal staff to identify gaps before official audits.
+  - *External Audits*: Performed by independent third-party assessors (e.g., SOC 2, ISO 27001, PCI-DSS compliance audits).
+- **Audit Steps**: Scope Definition ➡️ Evidence Collection ➡️ Control Testing ➡️ Gap Analysis ➡️ Audit Report & Remediation Plan.
 
 ---
 
-## 💡 Key Takeaways
-- Audits verify control effectiveness; SIEMs provide continuous visibility into live operational events.
+### 2. SIEM Tools & Centralized Logging
+- **Purpose**: Aggregates log telemetry from firewalls, routers, domain controllers, cloud environments, and endpoints into a single console for correlation and threat detection.
+- **Key SIEM Platforms**:
+  - **Google Chronicle**: Cloud-native SIEM built on Google infrastructure capable of analyzing petabytes of security telemetry instantly.
+  - **Splunk**: Industry-standard SIEM featuring Search Processing Language (SPL) for query execution, alert generation, and dashboard visualization.
+
+---
+
+## 📝 Key Takeaways
+- Audits provide point-in-time compliance validation; SIEMs deliver continuous operational visibility.

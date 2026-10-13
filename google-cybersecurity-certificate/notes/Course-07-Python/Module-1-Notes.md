@@ -1,10 +1,7 @@
 # Course 7 - Module 1: Python Basics & Programming Fundamentals
 
+**Status**: ⏳ UPCOMING
+**Course**: Course 7: Automate Cybersecurity Tasks with Python
+
 ## 📌 Module Overview
-Module 1 introduces Python syntax, data types (strings, integers, floats, booleans), variables, and arithmetic/logical operators.
-
----
-
-## 🔑 Key Topics & Notes
-- **Variables & Data Types**: Assigning values, converting types (`int()`, `str()`).
-- **Conditional Logic**: `if`, `elif`, `else` statements and logical operators (`and`, `or`, `not`).
+This upcoming module will introduce Python syntax, data types, variables, and arithmetic/logical operators for cybersecurity tasks.

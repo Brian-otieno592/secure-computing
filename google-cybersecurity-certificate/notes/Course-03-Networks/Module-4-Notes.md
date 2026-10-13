@@ -1,32 +1,37 @@
 # Course 3 - Module 4: Network Packet Analysis with Wireshark & tcpdump
 
-## 📌 Module Overview
-Module 4 provides hands-on methods for capturing, filtering, and analyzing network traffic using CLI and GUI packet inspection tools to detect security threats.
+**Course**: Course 3: Connect and Protect: Networks and Network Security
+**Module**: Module 4 — Packet Analysis and Traffic Monitoring
+**Status**: ✅ Completed
 
 ---
 
-## 🔑 Key Topics & Notes
-
-### 1. Network Diagnostics & Recon Tools
-- `ping`: Tests ICMP reachability between endpoints.
-- `traceroute` / `tracert`: Traces packet hops across intermediate routers.
-- `netstat` / `ss`: Displays active network socket connections and listening ports.
-- `nslookup` / `dig`: Performs DNS record lookups.
-- `arp`: Displays local ARP address translation cache.
-
-### 2. Packet Analysis Tools
-- **Wireshark**:
-  - Graphical packet analyzer for detailed deep-packet inspection (DPI).
-  - Powerful display filters (`http.request.method == "POST"`, `ip.src == 10.0.0.5`, `tcp.port == 80`).
-  - "Follow TCP Stream" feature to reconstruct plaintext application communications.
-- **tcpdump**:
-  - Command-line packet analyzer for Linux environments.
-  - Syntax examples:
-    - `tcpdump -i eth0`: Capture on specific interface.
-    - `tcpdump -i eth0 port 80`: Filter traffic on port 80.
-    - `tcpdump -w output.pcap`: Save captured packets to file for analysis.
+## 📘 Course Overview
+Module 4 focuses on active packet sniffing, command-line and GUI packet inspection, and filtering packet capture files (`.pcap`) to uncover malicious activity.
 
 ---
 
-## 💡 Key Takeaways
-- Packet captures reveal ground-truth evidence during network forensic investigations.
+## 🔑 Key Concepts & Deep-Dive Notes
+
+### 1. Packet Sniffing Tools
+
+#### **tcpdump (CLI Tool)**
+- Command-line packet capture utility for Linux systems.
+- **Common Command Syntax**:
+  - `tcpdump -i eth0`: Capture packets on `eth0` interface.
+  - `tcpdump -i eth0 port 80`: Capture HTTP traffic on port 80.
+  - `tcpdump -i eth0 src 192.168.1.50`: Capture traffic originating from specific IP.
+  - `tcpdump -w capture.pcap`: Save captured raw packets to a `.pcap` file.
+
+#### **Wireshark (GUI Tool)**
+- Industry-standard graphical network packet analysis software.
+- **Useful Display Filters**:
+  - `ip.addr == 192.168.1.1`: Show packets involving specific IP.
+  - `http.request.method == "POST"`: Isolate HTTP POST requests (often contains form/login data).
+  - `dns`: Display all DNS queries and responses.
+  - `tcp.flags.syn == 1 and tcp.flags.ack == 0`: Isolate initial TCP connection SYN requests.
+
+---
+
+## 📝 Key Takeaways
+- Packet captures reveal raw network truth and are essential for forensic investigation and protocol debugging.

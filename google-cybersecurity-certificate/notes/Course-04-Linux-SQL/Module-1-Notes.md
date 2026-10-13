@@ -1,26 +1,39 @@
 # Course 4 - Module 1: Linux Architecture & Operating System Basics
 
-## 📌 Module Overview
-Module 1 introduces the Linux operating system, Unix shell environment, file system tree hierarchy, and basic file operations used in security environments.
+**Course**: Course 4: Tools of the Trade: Linux and SQL
+**Module**: Module 1 — Operating System Fundamentals & Linux CLI
+**Status**: ✅ Completed
 
 ---
 
-## 🔑 Key Topics & Notes
-
-### 1. Linux Architecture Components
-- **Kernel**: The core OS component managing CPU, system memory, hardware devices, and processes.
-- **Shell**: The command-line interpreter (e.g., Bash) translating user text commands into kernel operations.
-- **System Utilities**: Programs for file management, networking, and system administration.
-
-### 2. Linux Directory Structure (`FHS`)
-- `/`: The root directory containing all system directories and files.
-- `/bin` & `/usr/bin`: Essential user command binaries (`ls`, `cat`, `grep`).
-- `/etc`: System-wide configuration files (e.g., `/etc/passwd`, `/etc/shadow`).
-- `/var`: Variable data files, particularly log directories (`/var/log/auth.log`, `/var/log/syslog`).
-- `/home`: User home directories.
-- `/tmp`: Temporary files directory cleared on system reboot.
+## 📘 Course Overview
+This module introduces the Linux operating system architecture, the Bash command-line interface (CLI), the Filesystem Hierarchy Standard (FHS), and essential commands for file system navigation.
 
 ---
 
-## 💡 Key Takeaways
-- Knowing where log files live (`/var/log`) is crucial for Linux incident investigations.
+## 🔑 Key Concepts & Deep-Dive Notes
+
+### 1. Linux Architecture & Components
+- **Kernel**: Core interface between system hardware (CPU, RAM, disk) and running processes.
+- **Shell (Bash)**: Command-line interpreter that executes user commands and scripts.
+- **Filesystem Hierarchy Standard (FHS)**:
+  - `/`: Root directory at the top of the tree hierarchy.
+  - `/etc`: Core system configuration files (`/etc/passwd`, `/etc/shadow`, `/etc/network/interfaces`).
+  - `/var/log`: System and application logs (`/var/log/auth.log`, `/var/log/syslog`).
+  - `/home`: User home directories.
+  - `/bin` & `/usr/bin`: Essential binary commands (`ls`, `cat`, `grep`).
+
+---
+
+### 2. Core File Operations Commands
+- `pwd`: Print working directory.
+- `ls -la`: List directory contents including hidden files (`.`) with file metadata (permissions, owner, size).
+- `cd /path`: Change current working directory.
+- `mkdir dir_name`: Create a new directory.
+- `rm -rf dir_name`: Recursively force-delete a directory and contents.
+- `cp source dest` / `mv source dest`: Copy or move/rename files.
+
+---
+
+## 📝 Key Takeaways
+- Linux is the backbone of security infrastructure; understanding `/var/log` is vital for log investigation.

@@ -1,27 +1,31 @@
 # Course 3 - Module 3: Network Hardening, Firewalls, and Defensive Controls
 
-## 📌 Module Overview
-Module 3 focuses on securing network boundaries, firewall architectures, Virtual Private Networks (VPNs), wireless security, and network segmentation strategies.
+**Course**: Course 3: Connect and Protect: Networks and Network Security
+**Module**: Module 3 — Network Hardening & Firewalls
+**Status**: ✅ Completed
 
 ---
 
-## 🔑 Key Topics & Notes
-
-### 1. Firewalls & Perimeter Security
-- **Stateless Firewalls**: Inspects individual packets based on static rules (source/destination IP, port numbers) without tracking state.
-- **Stateful Firewalls**: Tracks the state of active network connections and allows responsive incoming traffic matching established connections.
-- **Next-Generation Firewalls (NGFW)**: Includes deep packet inspection (DPI), Intrusion Prevention Systems (IPS), application-level control, and threat intelligence integration.
-
-### 2. Network Isolation & VPNs
-- **Network Segmentation**: Dividing physical networks into isolated virtual local area networks (VLANs) or subnets to prevent lateral movement by attackers.
-- **DMZ (Demilitarized Zone)**: A perimeter network segment containing public-facing services (web, email servers) separated from the internal enterprise network.
-- **VPN (Virtual Private Network)**: Encrypts network tunnels over untrusted networks (e.g., IPSec, OpenVPN, WireGuard) ensuring data confidentiality and integrity.
-
-### 3. Wireless Security
-- Encryption Standards: WPA2 (AES-CCMP), WPA3 (SAE - Simultaneous Authentication of Equals).
-- Threats: Rogue Access Points, Evil Twin attacks, unencrypted open Wi-Fi sniffing.
+## 📘 Course Overview
+Module 3 details boundary security, firewall classifications, Virtual Private Networks (VPNs), zone isolation, and wireless security defense.
 
 ---
 
-## 💡 Key Takeaways
-- Network segmentation ensures that a compromise in one zone does not grant access to sensitive enterprise data.
+## 🔑 Key Concepts & Deep-Dive Notes
+
+### 1. Firewalls & Traffic Filtering
+- **Stateless Firewalls**: Filters packets based solely on static rules (source/destination IP, port) without tracking active session state.
+- **Stateful Firewalls**: Monitors active connection state and context, automatically allowing return traffic for established sessions.
+- **Next-Generation Firewalls (NGFW)**: Integrates deep packet inspection (DPI), Intrusion Prevention Systems (IPS), application recognition, and threat intelligence.
+
+---
+
+### 2. Network Segmentation & Isolation
+- **Subnetting & VLANs**: Segmenting physical networks into logical subnets to contain lateral movement by threat actors.
+- **DMZ (Demilitarized Zone)**: Isolated perimeter subnetwork hosting public services (web, mail) to isolate internal corporate networks from external attack.
+- **VPN (Virtual Private Network)**: Creates an encrypted tunnel over public networks to preserve confidentiality and data integrity in transit.
+
+---
+
+## 📝 Key Takeaways
+- Defense-in-depth requires segmenting internal networks and validating state across all incoming traffic.

@@ -1,10 +1,7 @@
 # Course 8 - Module 2: Stakeholder Communication & Technical Documentation
 
+**Status**: ⏳ UPCOMING
+**Course**: Course 8: Put It to Work: Prepare for Cybersecurity Jobs
+
 ## 📌 Module Overview
-Module 2 focuses on creating executive summaries, technical incident reports, and translating complex technical details for business leadership.
-
----
-
-## 🔑 Key Topics & Notes
-- **Incident Reporting**: Structuring executive summaries, impact assessments, timeline analysis, and action items.
-- **Stakeholder Messaging**: Communicating risk clearly to non-technical business leaders.
+This upcoming module will focus on writing executive summaries, incident reports, and communicating risk to technical and non-technical stakeholders.

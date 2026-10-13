@@ -1,10 +1,7 @@
 # Course 8 - Module 1: Capstone Incident Analysis & Investigation
 
+**Status**: ⏳ UPCOMING
+**Course**: Course 8: Put It to Work: Prepare for Cybersecurity Jobs
+
 ## 📌 Module Overview
-Module 1 covers comprehensive end-to-end incident investigation, correlating multiple log sources, and synthesizing evidence.
-
----
-
-## 🔑 Key Topics & Notes
-- **Case Investigation**: Analyzing multi-stage attack scenarios across networks, endpoints, and databases.
-- **Root Cause Determination**: Identifying initial intrusion vectors and impacted assets.
+This upcoming module will cover comprehensive end-to-end incident investigation and evidence synthesis across multiple enterprise log sources.

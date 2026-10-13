@@ -1,10 +1,7 @@
 # Course 7 - Module 4: File Processing & Automated Security Tasks
 
+**Status**: ⏳ UPCOMING
+**Course**: Course 7: Automate Cybersecurity Tasks with Python
+
 ## 📌 Module Overview
-Module 4 covers reading and writing files in Python (`open()`, `with` statement), parsing allow/deny lists, and automating security administrative workflows.
-
----
-
-## 🔑 Key Topics & Notes
-- **File Handling**: Opening files safely (`with open("allow_list.txt", "r") as file:`).
-- **Automation Use Case**: Reading IP blocklists, filtering unauthorized IP addresses, and updating configuration files automatically.
+This upcoming module will cover opening and parsing files in Python to automate log analysis and IP allow/block lists.
