@@ -1,4 +1,4 @@
-# Confidential Computing 🔐
+# Secure Computing 🔐
 
 **Owner:** Brian Otieno  
 **Focus:** Defensive cybersecurity — threat detection, SIEM, network analysis, vulnerability research, and secure system design
@@ -12,7 +12,7 @@
 
 | Repository | Purpose | Status |
 |------------|---------|--------|
-| **[confidential-computing](https://github.com/Brian-otieno592/confidential-computing)** | ← You are here — projects, labs, tools | Active |
+| **[secure-computing](https://github.com/Brian-otieno592/secure-computing)** | ← You are here — projects, labs, tools | Active |
 | **[google-cybersecurity-certificate](https://github.com/Brian-otieno592/google-cybersecurity-certificate)** | Course notes, scripts, resources for all 8 courses | Active |
 | **[google-cybersecurity-portfolio](https://github.com/Brian-otieno592/google-cybersecurity-portfolio)** | Portfolio deliverables — audits, incident journals, Python scripts | Active |
 | **[SIEM-Simulations-Log-Analysis](https://github.com/Brian-otieno592/SIEM-Simulations-Log-Analysis)** | Suricata / Chronicle lab — custom detection rules, log parsing | Active |
@@ -62,10 +62,10 @@ The Google Cybersecurity Certificate is tracked in full at:
 | 2 | Manage Security Risks | ✅ |
 | 3 | Networks and Network Security | ✅ |
 | 4 | Linux and SQL | ✅ |
-| 5 | Assets, Threats, and Vulnerabilities | 🔄 |
-| 6 | Detection and Response | ⏳ |
-| 7 | Automate Tasks with Python | ⏳ |
-| 8 | Capstone | ⏳ |
+| 5 | Assets, Threats, and Vulnerabilities | ✅ |
+| 6 | Detection and Response | ✅ |
+| 7 | Automate Tasks with Python | ✅ |
+| 8 | Capstone | ✅ |
 
 ---
 
