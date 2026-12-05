@@ -1,68 +1,77 @@
-## Secure Computing
+# Confidential Computing 🔐
 
-**Brian** | Computer Scientist & Security Nerd.
+**Owner:** Brian Otieno  
+**Focus:** Defensive cybersecurity — threat detection, SIEM, network analysis, vulnerability research, and secure system design
 
-![CIA Triad](https://img.shields.io/badge/CIA%20Triad-2E8B57?style=flat)
-![NIST](https://img.shields.io/badge/NIST-CSF%20%26%20RMF-0052CC?style=flat)
-![Network Security](https://img.shields.io/badge/Network%20Security-006666?style=flat&logo=cisco&logoColor=white)
-![Security Hardening](https://img.shields.io/badge/Security%20Hardening-059669?style=flat)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Google Cybersecurity](https://img.shields.io/badge/Google%20Cybersecurity-In%20Progress-4285F4?style=flat&logo=google&logoColor=white)
-
-## About
-
-This repository documents my learning and exploration of how security can be made an indispensable layer of computing. It covers certifications, defensive systems, and projects related to building safe and resilient computing systems.
+> This repository is the central hub for all hands-on cybersecurity work beyond the Google Certificate coursework.
+> It cross-references the full certificate study repo and the SIEM lab repo — all three form a unified portfolio.
 
 ---
 
-## Frameworks and Tools
+## 🗂️ Repository Ecosystem
 
-Gained through the first four Google Cybersecurity courses:
-
-- **Security Frameworks & Models:** NIST Cybersecurity Framework (CSF), NIST SP 800-53, Risk Management Framework (RMF), CIA Triad, CIS Controls.
-- **Operating Systems & Command Line:** Linux Administration, Unix Shell, Bash CLI, File System Management, User Authorization & Access Control.
-- **Database Management & Querying:** SQL, Database Management Systems, Data Filtering and Retrieval for Security Analysis.
-- **Networking & Protocols:** Computer Networking, TCP/IP & OSI Models, Network Protocols, Network Architecture.
-- **Defensive Infrastructure & Controls:** Firewalls, VPNs, Cloud Security, System Hardening, Network Intrusion Defense.
-- **Security Operations & Analysis:** Vulnerability Assessments, Threat Analysis, Security Controls, Incident Response Concepts.
+| Repository | Purpose | Status |
+|------------|---------|--------|
+| **[confidential-computing](https://github.com/Brian-otieno592/confidential-computing)** | ← You are here — projects, labs, tools | Active |
+| **[google-cybersecurity-certificate](https://github.com/Brian-otieno592/google-cybersecurity-certificate)** | Course notes, scripts, resources for all 8 courses | Active |
+| **[google-cybersecurity-portfolio](https://github.com/Brian-otieno592/google-cybersecurity-portfolio)** | Portfolio deliverables — audits, incident journals, Python scripts | Active |
+| **[SIEM-Simulations-Log-Analysis](https://github.com/Brian-otieno592/SIEM-Simulations-Log-Analysis)** | Suricata / Chronicle lab — custom detection rules, log parsing | Active |
 
 ---
 
-## Certifications
+## 🎯 What This Repository Is For
 
-### Google Cybersecurity Professional Certificate — IN PROGRESS
+This is the **practical work layer** — things you build and run rather than study from:
 
-**4 of 8 courses completed.** Currently on Course 5: Assets, Threats, and Vulnerabilities.
+```
+confidential-computing/
+├── labs/           ← Hands-on lab write-ups and evidence
+├── tools/          ← Custom scripts and utilities built outside the cert coursework
+├── research/       ← Threat intelligence research and vulnerability notes
+└── README.md
+```
 
-| Course | Status | Certificate |
-| :--- | :---: | :--- |
-| Course 1: Foundations of Cybersecurity | ✅ Completed | — |
-| Course 2: Play It Safe: Manage Security Risks | ✅ Completed | — |
-| Course 3: Connect and Protect: Networks and Network Security | ✅ Completed | [View Certificate](https://coursera.org/share/cb0685cc01319525b2725670bab5596d) |
-| Course 4: Tools of the Trade: Linux and SQL | ✅ Completed | [View Certificate](https://coursera.org/share/08e7b7b13d79b8ece335657bf6ca963f) |
-| Course 5: Assets, Threats, and Vulnerabilities | ✅ Completed | — |
-| Course 6: Detection-Response | ✅ Completed | — |
-| Course 7: Python | ✅ Completed | — |
-| Course 8: Capstone | ⌛ In progress | — |
-Full notes, labs, and module breakdowns: [google-cybersecurity-certificate/](./google-cybersecurity-certificate/)
+> **Study notes and course content** live in [google-cybersecurity-certificate](https://github.com/Brian-otieno592/google-cybersecurity-certificate).  
+> **Portfolio deliverables** live in [google-cybersecurity-portfolio](https://github.com/Brian-otieno592/google-cybersecurity-portfolio).  
+> **SIEM lab** lives in [SIEM-Simulations-Log-Analysis](https://github.com/Brian-otieno592/SIEM-Simulations-Log-Analysis).
 
 ---
 
-## Contacts
+## 🧰 Core Skill Stack
 
-<p align="center">
-  <a href="https://github.com/Brian-otieno592">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/github.svg" width="30" height="30" alt="GitHub"/>
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/brian-otieno-86689b419/">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg" width="30" height="30" alt="LinkedIn"/>
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/atty_lurkn254">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg" width="30" height="30" alt="X"/>
-  </a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:tienobrian59@gmail.com">
-    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/gmail.svg" width="30" height="30" alt="Email"/>
-  </a>
-</p>
+| Domain | Tools & Concepts |
+|--------|-----------------|
+| Network Security | Wireshark · tcpdump · Nmap · Suricata · pfSense |
+| SIEM | Google Chronicle · Splunk · YARA-L · SPL |
+| Operating Systems | Linux (Ubuntu/Kali) · Windows event log analysis |
+| Threat Intelligence | MITRE ATT&CK · CISA KEV · VirusTotal |
+| Programming | Python 3 — log parsing, IoC extraction, file integrity |
+| Databases | MySQL / PostgreSQL — security investigation queries |
+| Frameworks | NIST CSF · NIST RMF · OWASP Top 10 · SANS IR |
+
+---
+
+## 📌 Connecting Certificate Work
+
+The Google Cybersecurity Certificate is tracked in full at:  
+👉 **[github.com/Brian-otieno592/google-cybersecurity-certificate](https://github.com/Brian-otieno592/google-cybersecurity-certificate)**
+
+| Course | Topic | Status |
+|--------|-------|:------:|
+| 1 | Foundations of Cybersecurity | ✅ |
+| 2 | Manage Security Risks | ✅ |
+| 3 | Networks and Network Security | ✅ |
+| 4 | Linux and SQL | ✅ |
+| 5 | Assets, Threats, and Vulnerabilities | 🔄 |
+| 6 | Detection and Response | ⏳ |
+| 7 | Automate Tasks with Python | ⏳ |
+| 8 | Capstone | ⏳ |
+
+---
+
+## 🚀 Current Focus
+
+- Completing Google Cybersecurity Certificate (Course 5 → 8)
+- Building Suricata IDS lab in SIEM-Simulations-Log-Analysis
+- Assembling portfolio deliverables for job applications
+- Target roles: SOC Analyst (Tier 1) · Security Analyst · Junior Penetration Tester
