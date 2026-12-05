@@ -42,9 +42,10 @@ Gained through the first four Google Cybersecurity courses:
 | Course 2: Play It Safe: Manage Security Risks | ✅ Completed | — |
 | Course 3: Connect and Protect: Networks and Network Security | ✅ Completed | [View Certificate](https://coursera.org/share/cb0685cc01319525b2725670bab5596d) |
 | Course 4: Tools of the Trade: Linux and SQL | ✅ Completed | [View Certificate](https://coursera.org/share/08e7b7b13d79b8ece335657bf6ca963f) |
-| Course 5: Assets, Threats, and Vulnerabilities | 🔄 IN PROGRESS | — |
-| Courses 6–8 | ⏳ Upcoming | — |
-
+| Course 5: Assets, Threats, and Vulnerabilities | ✅ Completed | — |
+| Course 6: Detection-Response | ✅ Completed | — |
+| Course 7: Python | ✅ Completed | — |
+| Course 8: Capstone | ⌛ In progress | — |
 Full notes, labs, and module breakdowns: [google-cybersecurity-certificate/](./google-cybersecurity-certificate/)
 
 ---
