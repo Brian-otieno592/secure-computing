@@ -16,3 +16,5 @@ Each entry maps to a real-world attack or threat actor profile.
 
 > Threat intelligence research feeds back into detection rules in
 > [SIEM-Simulations-Log-Analysis/rules/](https://github.com/Brian-otieno592/SIEM-Simulations-Log-Analysis/tree/main/rules)
+
+**New entry:** copy [`TEMPLATE.md`](TEMPLATE.md). Experiments go in `labs/`, reusable code in `tools/`; link them from the entry.
