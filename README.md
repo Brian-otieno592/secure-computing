@@ -71,7 +71,7 @@ The Google Cybersecurity Certificate is tracked in full at:
 
 ## 🚀 Current Focus
 
-- Completing Google Cybersecurity Certificate (Course 5 → 8)
+- Google Cybersecurity Certificate complete (8/8)
 - Building Suricata IDS lab in SIEM-Simulations-Log-Analysis
 - Assembling portfolio deliverables for job applications
 - Target roles: SOC Analyst (Tier 1) · Security Analyst · Junior Penetration Tester
