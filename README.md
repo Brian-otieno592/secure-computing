@@ -65,7 +65,7 @@ The Google Cybersecurity Certificate is tracked in full at:
 | 5 | Assets, Threats, and Vulnerabilities | ✅ |
 | 6 | Detection and Response | ✅ |
 | 7 | Automate Tasks with Python | ✅ |
-| 8 | Capstone | ⌛ |
+| 8 | Prepare for Cybersecurity Jobs | ✅ |
 
 ---
 
