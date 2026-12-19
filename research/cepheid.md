@@ -1,4 +1,3 @@
 # Research
 **Cepheid**   
-
-It's research aimed to establish understanding and protecting the integrity, privacy, safety and trustworthiness of increasingly intelligent, biological, autonomous and interconnected systems.
+Investigating the foundations of trust, integrity, privacy, identity and assurance across increasingly intelligent, autonomous and interconnected systems.
