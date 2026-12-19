@@ -10,3 +10,5 @@ To investigate and develop the theoretical foundations, technical principles, ar
 # Primary objective
 
 Establish a scientifically defensible framework that can eventually support the secure development and operation of future technologies.
+
+
